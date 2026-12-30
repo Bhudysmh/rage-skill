@@ -141,6 +141,11 @@ Each industry has a short guide in [`rage/references`](rage/references). They ar
 everyday phrases matched to professional terms, best practices, and common mistakes. Edit one, or
 add a new one and list it in the table in [`rage/SKILL.md`](rage/SKILL.md).
 
+## License
+
+[MIT](LICENSE). You can use, change and share Rage for free, as long as you keep the copyright
+notice and license text with it.
+
 ---
 
 Fan inspiration only. This project is not affiliated with or endorsed by xQc or Anthropic.
